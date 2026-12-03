@@ -1,6 +1,6 @@
 # BUARO
 
-Archived at Zenodo: [DOI 10.5281/zenodo.24221769](https://doi.org/10.5281/zenodo.24221769), which always leads to the latest version.
+Archived at Zenodo: [DOI 10.5281/zenodo.24791712](https://doi.org/10.5281/zenodo.24791712).
 
 **Bayesian Urban Adaptation and Resilience Optimization, built on real European data.**
 
@@ -138,11 +138,11 @@ Framework: Dimitrios Sargiotis, *AI for Planetary Resilience*, Springer Nature S
 
 Copyright © 2026 Dimitrios Sargiotis, National Technical University of Athens.
 
-BUARO is licensed under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0): it may be used, run, studied and changed for noncommercial purposes, such as research, teaching and work by public bodies, provided the copyright notice and the licence are kept. Any commercial use requires a separate written licence from Dimitrios Sargiotis. See [LICENSE](LICENSE). 
+BUARO is licensed under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0): it may be used, run, studied and changed for noncommercial purposes, such as research, teaching and work by public bodies, provided the copyright notice and the licence are kept. Any commercial use requires a separate written licence from Dimitrios Sargiotis. See [LICENSE](LICENSE).
 
 The method develops the Bayesian Urban Adaptation and Resilience Optimization Model of the book *AI for Planetary Resilience* (D. Sargiotis, Springer Nature Switzerland, 2027). If you use BUARO, please cite it as given in [CITATION.cff](CITATION.cff), or with the "Cite this repository" button on GitHub:
 
-> Sargiotis, D. (2026). *BUARO: Bayesian Urban Adaptation and Resilience Optimization* (Version 1.0.3) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24221769
+> Sargiotis, D. (2026). *BUARO: Bayesian Urban Adaptation and Resilience Optimization* (Version 1.0.3) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24791712
 
 The data keep their own licences, listed in the table of sources above.
 
