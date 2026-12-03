@@ -138,7 +138,7 @@ Framework: Dimitrios Sargiotis, *AI for Planetary Resilience*, Springer Nature S
 
 Copyright © 2026 Dimitrios Sargiotis, National Technical University of Athens.
 
-BUARO is licensed under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0): it may be used, run, studied and changed for noncommercial purposes, such as research, teaching and work by public bodies, provided the copyright notice and the licence are kept. Any commercial use requires a separate written licence from Dimitrios Sargiotis. See [LICENSE](LICENSE). Earlier versions distributed under EUPL v1.2, including version 1.0.1 archived at Zenodo, retain their original terms.
+BUARO is licensed under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0): it may be used, run, studied and changed for noncommercial purposes, such as research, teaching and work by public bodies, provided the copyright notice and the licence are kept. Any commercial use requires a separate written licence from Dimitrios Sargiotis. See [LICENSE](LICENSE). 
 
 The method develops the Bayesian Urban Adaptation and Resilience Optimization Model of the book *AI for Planetary Resilience* (D. Sargiotis, Springer Nature Switzerland, 2027). If you use BUARO, please cite it as given in [CITATION.cff](CITATION.cff), or with the "Cite this repository" button on GitHub:
 
