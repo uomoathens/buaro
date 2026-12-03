@@ -1,0 +1,326 @@
+{
+  "run": "2026-11-14T08:44:51Z",
+  "nuts": {
+    "regions": [
+      "EL307",
+      "EL303",
+      "EL301",
+      "EL302",
+      "EL304",
+      "EL305",
+      "EL306"
+    ],
+    "cached": true
+  },
+  "census": {
+    "cached": true,
+    "cells": 3820,
+    "fields": [
+      "GRD_ID",
+      "T",
+      "M",
+      "F",
+      "Y_LT15",
+      "Y_1564",
+      "Y_GE65",
+      "EMP",
+      "NAT",
+      "EU_OTH",
+      "OTH",
+      "SAME",
+      "CHG_IN",
+      "CHG_OUT",
+      "LAND_SURFACE",
+      "POPULATED",
+      "CNTR_ID",
+      "NUTS_ID"
+    ]
+  },
+  "clms_auth": "ok",
+  "clms": {
+    "street_tree_layer_2021": {
+      "request": {
+        "status": 201,
+        "body": {
+          "ErrorTaskIds": [],
+          "TaskIds": [
+            {
+              "TaskID": "56344911366"
+            }
+          ]
+        },
+        "tasks": [
+          "56344911366"
+        ]
+      },
+      "wait": {
+        "state": "done",
+        "urls": [
+          "https://copernicus-fme.eea.europa.eu/fmedatadownload/results/15231.zip"
+        ],
+        "history": [
+          {
+            "http": 200,
+            "status": [
+              "Queued"
+            ]
+          },
+          {
+            "http": 200,
+            "status": [
+              "Finished_ok"
+            ]
+          }
+        ],
+        "body": {
+          "Datasets": [
+            {
+              "DatasetID": "efc14569ae0548148a1eba237ea2df14",
+              "DatasetPath": "",
+              "DatasetSource": "EEA",
+              "DatasetTitle": "Urban Atlas Street Tree Layer 2021 (vector), Europe, 3-yearly",
+              "FileID": "f91d4546-ca91-4f09-8e53-02157ee4aa79",
+              "FilePath": "SDpcVXJiYW5fQXRsYXNcVXJiYW5fQXRsYXNcU3RyZWV0X1RyZWVfTGF5ZXIoU1RMKV8yMDIxXERhdGFcZGF0YS1kZXRhaWxzXENMTVNfVUFfU1RMX1MyMDIxX1YwMDVoYV9FTDAwMUwxX0FUSElOQV8wMzAzNV9WMDFfUjAyXzIwMjUxMTIxLnppcA==",
+              "FileStructure": "Tiled dataset"
+            }
+          ],
+          "DownloadURL": "https://copernicus-fme.eea.europa.eu/fmedatadownload/results/15231.zip",
+          "FMETaskId": 15231,
+          "FileSize": 2736168,
+          "FinalizationDateTime": "2026-11-14T08:44:57.579292+00:00",
+          "Message": "Download process finished successfully",
+          "RegistrationDateTime": "2026-11-14T08:44:54.010636+00:00",
+          "Status": "Finished_ok"
+        }
+      },
+      "download": [
+        {
+          "diagnostic_plain": {
+            "status": 403,
+            "final_url": "https://copernicus-fme.eea.europa.eu/fmedatadownload/results/15231.zip",
+            "server": "Microsoft-Azure-Application-Gateway/v2",
+            "type": "text/html",
+            "length": "179",
+            "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>Microsoft-Azure-Application-Gateway/v2</center>\r\n</body>\r\n</html>\r\n"
+          },
+          "diagnostic_browser": {
+            "status": 200,
+            "final_url": "https://copernicus-fme.eea.europa.eu/fmedatadownload/results/15231.zip",
+            "server": null,
+            "type": "application/zip",
+            "length": "2736168",
+            "body": ""
+          }
+        },
+        {
+          "diagnostic_plain": {
+            "status": 403,
+            "final_url": "https://copernicus-fme.eea.europa.eu/fmedatadownload/results/15231.zip",
+            "server": "Microsoft-Azure-Application-Gateway/v2",
+            "type": "text/html",
+            "length": "179",
+            "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>Microsoft-Azure-Application-Gateway/v2</center>\r\n</body>\r\n</html>\r\n"
+          },
+          "diagnostic_browser": {
+            "status": 200,
+            "final_url": "https://copernicus-fme.eea.europa.eu/fmedatadownload/results/15231.zip",
+            "server": null,
+            "type": "application/zip",
+            "length": "2736168",
+            "body": ""
+          }
+        },
+        {
+          "attempt": 0,
+          "auth": false,
+          "status": "ok"
+        }
+      ],
+      "layers": [
+        {
+          "path": "data/raw/static/street_tree_layer_2021/Results/CLMS_UA_STL_S2021_V005ha_EL001L1_ATHINA_03035_V01_R02_20251121/CLMS_UA_STL_S2021_V005ha_EL001L1_ATHINA_03035_V01_R02_20251121.fgb",
+          "features": 25375,
+          "crs": "EPSG:3035",
+          "geometry": "MultiPolygon",
+          "fields": [
+            "area",
+            "perimeter",
+            "country",
+            "fua_code",
+            "fua_name",
+            "STL"
+          ],
+          "bounds": [
+            5513338.875600001,
+            1733257.8268,
+            5563618.875600001,
+            1803692.8268
+          ]
+        },
+        {
+          "path": "data/raw/static/street_tree_layer_2021/Results/CLMS_UA_STL_S2021_V005ha_EL001L1_ATHINA_03035_V01_R02_20251121/CLMS_UA_UM_S2021_V005ha_EL001L1_ATHINA_03035_V01_R02_20251121.fgb",
+          "features": 8171,
+          "crs": "EPSG:3035",
+          "geometry": "Polygon",
+          "fields": [
+            "class"
+          ],
+          "bounds": [
+            5513228.875600001,
+            1733137.8268,
+            5563753.875600001,
+            1803822.8268
+          ]
+        }
+      ],
+      "class_column": null,
+      "population_columns": [],
+      "rows": 7
+    },
+    "urban_atlas_2021": {
+      "request": {
+        "status": 201,
+        "body": {
+          "ErrorTaskIds": [],
+          "TaskIds": [
+            {
+              "TaskID": "12766684021"
+            }
+          ]
+        },
+        "tasks": [
+          "12766684021"
+        ]
+      },
+      "wait": {
+        "state": "done",
+        "urls": [
+          "https://copernicus-fme.eea.europa.eu/fmedatadownload/results/15232.zip"
+        ],
+        "history": [
+          {
+            "http": 200,
+            "status": [
+              "Queued"
+            ]
+          },
+          {
+            "http": 200,
+            "status": [
+              "Finished_ok"
+            ]
+          }
+        ],
+        "body": {
+          "Datasets": [
+            {
+              "DatasetID": "52717fed21404857a943c1ef92e505ab",
+              "DatasetPath": "",
+              "DatasetSource": "EEA",
+              "DatasetTitle": "Urban Atlas Land Cover/Land Use 2021 (vector), Europe, 3-yearly",
+              "FileID": "acc22b3c-ef21-4a98-9d49-0b39257ebe3c",
+              "FilePath": "SDpcVXJiYW5fQXRsYXNcVXJiYW5fQXRsYXNcVXJiYW5fQXRsYXMoVUEpXzIwMjFcRGF0YVxkYXRhLWRldGFpbHNcQ0xNU19VQV9MQ1VfUzIwMjFfVjAyNWhhX0VMMDAxTDFfQVRISU5BXzAzMDM1X1YwMV9SMDBfMjAyNDEyMTMuemlw",
+              "FileStructure": "Tiled dataset"
+            }
+          ],
+          "DownloadURL": "https://copernicus-fme.eea.europa.eu/fmedatadownload/results/15232.zip",
+          "FMETaskId": 15232,
+          "FileSize": 66270591,
+          "FinalizationDateTime": "2026-11-14T08:46:11.773974+00:00",
+          "Message": "Download process finished successfully",
+          "RegistrationDateTime": "2026-11-14T08:46:05.571933+00:00",
+          "Status": "Finished_ok"
+        }
+      },
+      "download": [
+        {
+          "diagnostic_plain": {
+            "status": 403,
+            "final_url": "https://copernicus-fme.eea.europa.eu/fmedatadownload/results/15232.zip",
+            "server": "Microsoft-Azure-Application-Gateway/v2",
+            "type": "text/html",
+            "length": "179",
+            "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>Microsoft-Azure-Application-Gateway/v2</center>\r\n</body>\r\n</html>\r\n"
+          },
+          "diagnostic_browser": {
+            "status": 200,
+            "final_url": "https://copernicus-fme.eea.europa.eu/fmedatadownload/results/15232.zip",
+            "server": null,
+            "type": "application/zip",
+            "length": "66270591",
+            "body": ""
+          }
+        },
+        {
+          "diagnostic_plain": {
+            "status": 403,
+            "final_url": "https://copernicus-fme.eea.europa.eu/fmedatadownload/results/15232.zip",
+            "server": "Microsoft-Azure-Application-Gateway/v2",
+            "type": "text/html",
+            "length": "179",
+            "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>Microsoft-Azure-Application-Gateway/v2</center>\r\n</body>\r\n</html>\r\n"
+          },
+          "diagnostic_browser": {
+            "status": 200,
+            "final_url": "https://copernicus-fme.eea.europa.eu/fmedatadownload/results/15232.zip",
+            "server": null,
+            "type": "application/zip",
+            "length": "66270591",
+            "body": ""
+          }
+        },
+        {
+          "attempt": 0,
+          "auth": false,
+          "status": "ok"
+        }
+      ],
+      "layers": [
+        {
+          "path": "data/raw/static/urban_atlas_2021/Results/CLMS_UA_LCU_S2021_V025ha_EL001L1_ATHINA_03035_V01_R00_20241213/CLMS_UA_LCU_S2021_V025ha_EL001L1_ATHINA_03035_V01_R00_20241213.fgb",
+          "features": 87254,
+          "crs": "EPSG:3035",
+          "geometry": "MultiPolygon",
+          "fields": [
+            "country",
+            "fua_name",
+            "fua_code",
+            "code_2021",
+            "class_2021",
+            "prod_date",
+            "identifier",
+            "perimeter",
+            "area",
+            "comment"
+          ],
+          "bounds": [
+            5513111.118036881,
+            1731074.3213062116,
+            5563940.786386447,
+            1804227.0278954897
+          ]
+        }
+      ],
+      "class_column": "code_2021",
+      "population_columns": [],
+      "rows": 147
+    }
+  },
+  "cells": {
+    "cells": 3820,
+    "cells_with_land": 1971,
+    "regions": 7,
+    "from": "stored land use",
+    "cells_100m": 194751,
+    "grid_100m": {
+      "width": 510,
+      "height": 730,
+      "bounds": [
+        5513000.0,
+        1731000.0,
+        5564000.0,
+        1804000.0
+      ]
+    }
+  }
+}

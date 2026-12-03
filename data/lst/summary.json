@@ -1,0 +1,319 @@
+{
+  "effects": [
+    {
+      "period": "training summers",
+      "feature": "tree_share",
+      "label": "Street tree cover",
+      "unit": "+10 percentage points",
+      "effect_c": -0.26565378513992355,
+      "low_c": -0.3024263257540003,
+      "high_c": -0.22888124452584677,
+      "p_value": 1.637160514908314e-45,
+      "cells": 62700
+    },
+    {
+      "period": "training summers",
+      "feature": "green_urban_share",
+      "label": "Green urban areas",
+      "unit": "+10 percentage points",
+      "effect_c": 0.022742707925610128,
+      "low_c": -0.022512522418339495,
+      "high_c": 0.06799793826955974,
+      "p_value": 0.324640498143847,
+      "cells": 62700
+    },
+    {
+      "period": "training summers",
+      "feature": "dense_fabric_share",
+      "label": "Dense, highly sealed urban fabric",
+      "unit": "+10 percentage points",
+      "effect_c": -0.10011970355054196,
+      "low_c": -0.127400934132125,
+      "high_c": -0.07283847296895893,
+      "p_value": 6.343196194388565e-13,
+      "cells": 62700
+    },
+    {
+      "period": "training summers",
+      "feature": "artificial_share",
+      "label": "Built-up land",
+      "unit": "+10 percentage points",
+      "effect_c": -0.05810633299169659,
+      "low_c": -0.08351904143370255,
+      "high_c": -0.03269362454969063,
+      "p_value": 7.413025228390938e-06,
+      "cells": 62700
+    },
+    {
+      "period": "training summers",
+      "feature": "elevation",
+      "label": "Elevation",
+      "unit": "+100 m",
+      "effect_c": -0.5385184975274075,
+      "low_c": -0.78999469563833,
+      "high_c": -0.28704229941648496,
+      "p_value": 2.7032559083650403e-05,
+      "cells": 62700
+    },
+    {
+      "period": "unseen summers",
+      "feature": "tree_share",
+      "label": "Street tree cover",
+      "unit": "+10 percentage points",
+      "effect_c": -0.23324871122315283,
+      "low_c": -0.2652660370222458,
+      "high_c": -0.20123138542405983,
+      "p_value": 2.97987375338371e-46,
+      "cells": 62700
+    },
+    {
+      "period": "unseen summers",
+      "feature": "green_urban_share",
+      "label": "Green urban areas",
+      "unit": "+10 percentage points",
+      "effect_c": 0.05136954017286177,
+      "low_c": 0.004537169734350072,
+      "high_c": 0.09820191061137347,
+      "p_value": 0.03156728943203078,
+      "cells": 62700
+    },
+    {
+      "period": "unseen summers",
+      "feature": "dense_fabric_share",
+      "label": "Dense, highly sealed urban fabric",
+      "unit": "+10 percentage points",
+      "effect_c": -0.11031863788341537,
+      "low_c": -0.1380145531811746,
+      "high_c": -0.08262272258565616,
+      "p_value": 5.858965437864284e-15,
+      "cells": 62700
+    },
+    {
+      "period": "unseen summers",
+      "feature": "artificial_share",
+      "label": "Built-up land",
+      "unit": "+10 percentage points",
+      "effect_c": -0.08408732242888883,
+      "low_c": -0.10886806711488964,
+      "high_c": -0.059306577742888035,
+      "p_value": 2.9179632934551245e-11,
+      "cells": 62700
+    },
+    {
+      "period": "unseen summers",
+      "feature": "elevation",
+      "label": "Elevation",
+      "unit": "+100 m",
+      "effect_c": -0.44973605669018635,
+      "low_c": -0.7065527484669419,
+      "high_c": -0.1929193649134308,
+      "p_value": 0.0005985320265131705,
+      "cells": 62700
+    }
+  ],
+  "curve": [
+    {
+      "tree_cover": "0-2%",
+      "effect_c": 0.0,
+      "low_c": 0.0,
+      "high_c": 0.0,
+      "cells": 36610,
+      "reference": true
+    },
+    {
+      "tree_cover": "2-5%",
+      "effect_c": -0.23491877785034063,
+      "low_c": -0.279043407819424,
+      "high_c": -0.1907941478812573,
+      "cells": 4109,
+      "reference": false
+    },
+    {
+      "tree_cover": "5-10%",
+      "effect_c": -0.30525044353229347,
+      "low_c": -0.3586314815747699,
+      "high_c": -0.25186940548981707,
+      "cells": 6620,
+      "reference": false
+    },
+    {
+      "tree_cover": "10-20%",
+      "effect_c": -0.5229536134700609,
+      "low_c": -0.5959768835703355,
+      "high_c": -0.4499303433697862,
+      "cells": 6592,
+      "reference": false
+    },
+    {
+      "tree_cover": "20-30%",
+      "effect_c": -0.8055096894287779,
+      "low_c": -0.9179058608823506,
+      "high_c": -0.6931135179752052,
+      "cells": 3478,
+      "reference": false
+    },
+    {
+      "tree_cover": "30-40%",
+      "effect_c": -0.9955595365004821,
+      "low_c": -1.15919834421442,
+      "high_c": -0.8319207287865442,
+      "cells": 2039,
+      "reference": false
+    },
+    {
+      "tree_cover": "40-100%",
+      "effect_c": -1.413692328289664,
+      "low_c": -1.6092977907281085,
+      "high_c": -1.2180868658512196,
+      "cells": 3252,
+      "reference": false
+    }
+  ],
+  "unseen": [
+    {
+      "summer": 2023,
+      "cells": 62700,
+      "r2_within": 0.09219674546982981,
+      "rmse_c": 1.150934330637474,
+      "tree_effect_c": -0.24393210832146528,
+      "tree_low_c": -0.2778587921493145,
+      "tree_high_c": -0.210005424493616
+    },
+    {
+      "summer": 2024,
+      "cells": 62700,
+      "r2_within": 0.08796435190044483,
+      "rmse_c": 1.157285092440711,
+      "tree_effect_c": -0.23210984184441227,
+      "tree_low_c": -0.2667431363844061,
+      "tree_high_c": -0.1974765473044184
+    },
+    {
+      "summer": 2025,
+      "cells": 62700,
+      "r2_within": 0.08379856183475587,
+      "rmse_c": 1.1329411708227763,
+      "tree_effect_c": -0.2227540667163771,
+      "tree_low_c": -0.2539960522848304,
+      "tree_high_c": -0.19151208114792379
+    },
+    {
+      "summer": 2026,
+      "cells": 62699,
+      "r2_within": 0.08882953011467931,
+      "rmse_c": 1.0877408223599243,
+      "tree_effect_c": -0.2355724193488815,
+      "tree_low_c": -0.26502893160306257,
+      "tree_high_c": -0.20611590709470048
+    }
+  ],
+  "validation": {
+    "train_years": [
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022
+    ],
+    "test_years": [
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "train_cells": 62700,
+    "train_r2_within": 0.10722166321381266,
+    "min_built_up": 0.5,
+    "test_cells": 62700,
+    "test_r2_within": 0.09150275405713604,
+    "test_rmse_c": 1.1109947818372599,
+    "test_sd_c": 1.1656111009575445
+  },
+  "summers": [
+    {
+      "year": 2014,
+      "cells": 235809,
+      "scenes": 10.0,
+      "mean_lst_c": 41.64835414081933
+    },
+    {
+      "year": 2015,
+      "cells": 241169,
+      "scenes": 13.0,
+      "mean_lst_c": 38.84901085160396
+    },
+    {
+      "year": 2016,
+      "cells": 239078,
+      "scenes": 14.0,
+      "mean_lst_c": 40.095615038487935
+    },
+    {
+      "year": 2017,
+      "cells": 243702,
+      "scenes": 15.0,
+      "mean_lst_c": 39.536743686552384
+    },
+    {
+      "year": 2018,
+      "cells": 248096,
+      "scenes": 11.0,
+      "mean_lst_c": 39.24122490245906
+    },
+    {
+      "year": 2019,
+      "cells": 242188,
+      "scenes": 12.0,
+      "mean_lst_c": 38.76448884247704
+    },
+    {
+      "year": 2020,
+      "cells": 235168,
+      "scenes": 10.0,
+      "mean_lst_c": 38.48197656426588
+    },
+    {
+      "year": 2021,
+      "cells": 242030,
+      "scenes": 17.0,
+      "mean_lst_c": 41.306559553067075
+    },
+    {
+      "year": 2022,
+      "cells": 251858,
+      "scenes": 23.0,
+      "mean_lst_c": 38.71852577387694
+    },
+    {
+      "year": 2023,
+      "cells": 257227,
+      "scenes": 30.0,
+      "mean_lst_c": 40.92222592192082
+    },
+    {
+      "year": 2024,
+      "cells": 281837,
+      "scenes": 32.0,
+      "mean_lst_c": 40.33720487305522
+    },
+    {
+      "year": 2025,
+      "cells": 264895,
+      "scenes": 33.0,
+      "mean_lst_c": 40.114251268211305
+    },
+    {
+      "year": 2026,
+      "cells": 250891,
+      "scenes": 26.0,
+      "mean_lst_c": 39.892303401516564
+    }
+  ],
+  "scenes_used": 246,
+  "scenes_found": 349,
+  "map": "lst_map.png"
+}
