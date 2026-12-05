@@ -1,14 +1,13 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
+message: "Copyright (c) 2026 Dimitrios Sargiotis. All rights reserved. If you refer to this software, please cite it as below."
 title: "BUARO: Bayesian Urban Adaptation and Resilience Optimization"
 type: software
 authors:
   - family-names: Sargiotis
     given-names: Dimitrios
     affiliation: "National Technical University of Athens"
-version: 1.0.3
-date-released: "2026-12-03"
-license: PolyForm-Noncommercial-1.0.0
+version: 1.1.0
+date-released: "2026-12-05"
 repository-code: "https://github.com/uomoathens/buaro"
 url: "https://uomoathens.github.io/buaro/"
 abstract: "Software that turns the Bayesian Urban Adaptation and Resilience Optimization Model of the book AI for Planetary Resilience into a self-updating instrument. It estimates heat-related mortality by area from official European data, tests itself on unseen summers, measures urban cooling from Landsat at 100 m, projects heat deaths at 1.5, 2 and 3 degrees of global warming, and ranks protective measures."
