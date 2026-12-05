@@ -1,5 +1,7 @@
 # BUARO
 
+Archived at Zenodo: [DOI 10.5281/zenodo.24861771](https://doi.org/10.5281/zenodo.24861771).
+
 **Bayesian Urban Adaptation and Resilience Optimization, built on real European data.**
 
 BUARO turns the Bayesian Urban Adaptation and Resilience Optimization Model from Dimitrios Sargiotis, *AI for Planetary Resilience* (Springer, 2027, Section 1.5.2, Table 1.29, [link.springer.com/book/9783032355393](https://link.springer.com/book/9783032355393)) into software that runs on real data.
@@ -140,7 +142,7 @@ All rights reserved. The code and the results are public so that they can be rea
 
 The method develops the Bayesian Urban Adaptation and Resilience Optimization Model of the book *AI for Planetary Resilience* (D. Sargiotis, Springer Nature Switzerland, 2027). If you refer to BUARO, please cite it as given in [CITATION.cff](CITATION.cff), or with the "Cite this repository" button on GitHub:
 
-> Sargiotis, D. (2026). *BUARO: Bayesian Urban Adaptation and Resilience Optimization* (Version 1.1.0) [Computer software]. https://github.com/uomoathens/buaro
+> Sargiotis, D. (2026). *BUARO: Bayesian Urban Adaptation and Resilience Optimization* (Version 1.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24861771
 
 The data keep their own licences, listed in the table of sources above.
 
