@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-12-04",
-  "end_date": "2026-11-27",
+  "run_date": "2026-12-05",
+  "end_date": "2026-11-28",
   "deaths_dataset": "demo_r_mwk3_t",
   "spatial_level": "NUTS3",
   "regions": [
